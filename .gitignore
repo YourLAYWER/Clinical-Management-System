@@ -1,0 +1,20 @@
+# Prerequisites
+node_modules/
+bin/
+obj/
+
+# Database & Secrets (CRITICAL)
+.env
+*.db
+*.sqlite
+config/database.json
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
